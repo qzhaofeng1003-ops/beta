@@ -3,16 +3,16 @@
   "contentUrl": "",
   "contentSize": 0,
   "contentMd5": "",
-  "更新时间": "2026-12-14 15:30",
+  "updateTime": "2026-12-14 15:30",
   "updateTitle": "本次更新内容",
-  "更改日志": [],
-  "强制"假的
-  没有任何的: "",
-  "appURL": "",
-  "远程": {
+  "changelog": [],
+  "force": false,
+  "minApp": "",
+  "appUrl": "",
+  "remote": {
     "noticeTitle": "站点公告",
-    "通知"测试文本"",
+    "notice": "12 月 14 日：下载中心支持断点续传，Telegram 官方版已换新包。",
     "noticeLink": "",
-    "noticePopup": 正确
+    "noticePopup": true
   }
 }
